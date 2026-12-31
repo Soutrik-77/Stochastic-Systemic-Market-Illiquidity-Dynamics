@@ -27,3 +27,4 @@ deterioration.
 * `SMI(2020_2021)_60.ipynb` — Bin 2 (2020–2021), 60-day rolling window
 * `SMI(2021_2022)_30.ipynb` — Bin 3 (2021–2022), 30-day rolling window
 * `SMI(2021_2022)_60.ipynb` — Bin 3 (2021–2022), 60-day rolling window
+* `SMI_Data.ipynb` — Total SMI Dataset
